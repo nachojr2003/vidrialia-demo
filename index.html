@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Vidrialia — Ventanas y Mamparas de alta gama · Cotiza en segundos</title>
+<meta name="description" content="Diseño e instalación de ventanas y mamparas de alta gama en Lima. Líneas Nova, Euro y PVC. Cotiza tu proyecto al instante con nuestro asistente.">
+<style>
+  :root{
+    --char:#1A1A1A; --char2:#232323; --ink:#2b2b2b;
+    --gold:#C6A24E; --gold-d:#a9863a; --gold-soft:#F1E6C8;
+    --paper:#ffffff; --cream:#f6f3ec; --line:#e7e2d6;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    font-family:'Segoe UI',system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;
+    color:var(--ink); background:var(--paper); -webkit-font-smoothing:antialiased;
+    line-height:1.6;
+  }
+  .serif{font-family:Georgia,'Times New Roman',serif}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+  .eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-d)}
+  .eyebrow::before{content:"";width:34px;height:2px;background:var(--gold)}
+  h2.big{font-size:clamp(26px,4.4vw,42px);font-weight:800;letter-spacing:-.01em;color:var(--char);margin:14px 0 0;line-height:1.08;text-transform:uppercase}
+
+  /* Ribbon demo */
+  .ribbon{background:var(--char);color:#fff;text-align:center;font-size:12.5px;letter-spacing:.02em;padding:8px 16px}
+  .ribbon b{color:var(--gold)}
+
+  /* Top bar */
+  .topbar{position:sticky;top:0;z-index:50;background:rgba(26,26,26,.92);backdrop-filter:saturate(1.2) blur(6px);border-bottom:1px solid rgba(255,255,255,.08)}
+  .topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .topbar img{height:38px;display:block}
+  .topbar .nav{display:flex;gap:26px}
+  .topbar .nav a{color:#e8e6e1;text-decoration:none;font-size:14px;font-weight:500;letter-spacing:.02em}
+  .topbar .nav a:hover{color:var(--gold)}
+  .btn-gold{background:var(--gold);color:#1a1a1a;border:0;padding:10px 18px;border-radius:6px;font-weight:700;font-size:14px;cursor:pointer;text-decoration:none;display:inline-block;transition:filter .15s}
+  .btn-gold:hover{filter:brightness(1.07)}
+  @media (max-width:760px){.topbar .nav{display:none}}
+
+  /* Hero */
+  .hero{position:relative;background:radial-gradient(1200px 500px at 70% -10%,#2c2c2c 0%,var(--char) 55%);color:#fff;overflow:hidden}
+  .hero::after{content:"";position:absolute;inset:0;background:
+    linear-gradient(115deg,transparent 0 62%,rgba(198,162,78,.10) 62% 63%,transparent 63%),
+    linear-gradient(115deg,transparent 0 70%,rgba(198,162,78,.07) 70% 70.6%,transparent 71%);
+    pointer-events:none}
+  .hero .wrap{position:relative;z-index:2;padding:76px 24px 88px;max-width:820px}
+  .hero h1{font-size:clamp(34px,6.2vw,62px);font-weight:800;line-height:1.03;letter-spacing:-.02em;margin:18px 0 0}
+  .hero h1 .g{color:var(--gold)}
+  .hero p.lead{margin:22px 0 0;font-size:clamp(16px,2.2vw,20px);color:#d9d6cf;max-width:620px;line-height:1.6}
+  .hero .cta-row{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
+  .btn-outline{border:1px solid rgba(255,255,255,.3);color:#fff;background:transparent;padding:12px 22px;border-radius:6px;font-weight:600;font-size:15px;cursor:pointer;text-decoration:none;transition:all .15s}
+  .btn-outline:hover{border-color:var(--gold);color:var(--gold)}
+  .btn-gold.lg{padding:13px 26px;font-size:15px}
+  .hero .metrics{display:flex;gap:38px;flex-wrap:wrap;margin-top:52px;padding-top:26px;border-top:1px solid rgba(255,255,255,.12)}
+  .hero .metrics div b{display:block;font-size:26px;font-weight:800;color:var(--gold)}
+  .hero .metrics div span{font-size:13px;color:#c9c6bf}
+
+  /* Sección líneas */
+  section{padding:76px 0}
+  .lead-block{max-width:640px}
+  .lead-block p{color:#54504a;font-size:16.5px;margin:16px 0 0}
+  .lines{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+  @media (max-width:820px){.lines{grid-template-columns:1fr}}
+  .line-card{border:1px solid var(--line);border-radius:14px;padding:26px 24px;background:var(--paper);transition:transform .2s,box-shadow .2s;position:relative;overflow:hidden}
+  .line-card::before{content:"";position:absolute;top:0;left:0;width:100%;height:4px;background:var(--gold)}
+  .line-card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(26,26,26,.10)}
+  .line-card .num{font-size:13px;font-weight:800;color:var(--gold-d);letter-spacing:.18em}
+  .line-card h3{font-size:23px;font-weight:800;color:var(--char);margin:6px 0 2px;text-transform:uppercase;letter-spacing:.01em}
+  .line-card .kick{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#9a9484}
+  .line-card p{font-size:14.5px;color:#57534c;margin:14px 0 0}
+  .line-card ul{list-style:none;margin:16px 0 0;padding:0}
+  .line-card li{font-size:13.5px;color:#4a463f;padding:5px 0 5px 22px;position:relative}
+  .line-card li::before{content:"◆";position:absolute;left:0;color:var(--gold);font-size:10px;top:7px}
+
+  /* Cómo funciona (cotizador IA) */
+  .how{background:var(--char);color:#fff}
+  .how .eyebrow{color:var(--gold)}
+  .how h2.big{color:#fff}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:44px}
+  @media (max-width:820px){.steps{grid-template-columns:1fr}}
+  .step{padding:26px 22px;border:1px solid rgba(255,255,255,.12);border-radius:14px;background:rgba(255,255,255,.03)}
+  .step .n{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--gold);color:var(--gold);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:18px}
+  .step h4{font-size:17px;font-weight:700;margin:16px 0 8px;color:#fff}
+  .step p{font-size:14px;color:#c4c1ba;margin:0}
+  .how .cta-center{text-align:center;margin-top:46px}
+  .how .cta-center p{color:#cfccc4;font-size:15px;margin-bottom:16px}
+
+  /* Contacto */
+  .contact{background:var(--cream)}
+  .contact-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;margin-top:38px}
+  @media (max-width:760px){.contact-grid{grid-template-columns:1fr}}
+  .contact .item{display:flex;gap:14px;margin-bottom:20px}
+  .contact .item .ic{width:40px;height:40px;flex-shrink:0;border-radius:9px;background:var(--char);color:var(--gold);display:flex;align-items:center;justify-content:center}
+  .contact .item .ic svg{width:19px;height:19px;fill:var(--gold)}
+  .contact .item b{display:block;color:var(--char);font-size:14.5px}
+  .contact .item span{color:#615c53;font-size:14px}
+  .contact .card-quote{background:var(--char);color:#fff;border-radius:16px;padding:32px 28px}
+  .contact .card-quote h3{font-size:22px;font-weight:800;margin:8px 0 10px;text-transform:uppercase}
+  .contact .card-quote p{color:#cfccc4;font-size:15px;margin:0 0 22px}
+
+  footer{background:var(--char2);color:#b8b4ac;padding:30px 0;font-size:13px}
+  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+  footer a{color:var(--gold);text-decoration:none}
+  footer img{height:30px;opacity:.9}
+</style>
+</head>
+<body>
+  <div class="ribbon">Demostración preparada por <b>IJV Agency</b> para Vidrialia · El asistente cotiza con precios referenciales</div>
+
+  <div class="topbar">
+    <div class="wrap">
+      <img src="/logo.jpg" alt="Vidrialia">
+      <nav class="nav">
+        <a href="#lineas">Líneas</a>
+        <a href="#cotizador">Cotizador IA</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <a class="btn-gold" href="#" onclick="if(window.vidrialiaAgent){window.vidrialiaAgent.open();}return false;">Cotizar ahora</a>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="wrap">
+      <span class="eyebrow">Ventanas &amp; Mamparas de alta gama</span>
+      <h1>Transforma tu espacio con <span class="g">luz, diseño y silencio</span>.</h1>
+      <p class="lead">Diseño e instalación de ventanas y mamparas premium en Lima. Ahora, con nuestro asistente puedes obtener una <b style="color:#fff">cotización al instante</b> — sin esperas, sin ir y venir de correos.</p>
+      <div class="cta-row">
+        <a class="btn-gold lg" href="#" onclick="if(window.vidrialiaAgent){window.vidrialiaAgent.open();}return false;">💬 Cotiza en segundos</a>
+        <a class="btn-outline" href="#lineas">Ver nuestras líneas</a>
+      </div>
+      <div class="metrics">
+        <div><b>3</b><span>Líneas: Nova · Euro · PVC</span></div>
+        <div><b>2</b><span>Showrooms en Lima</span></div>
+        <div><b>24/7</b><span>Cotiza cuando quieras</span></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- LÍNEAS -->
+  <section id="lineas">
+    <div class="wrap">
+      <div class="lead-block">
+        <span class="eyebrow">Nuestros modelos</span>
+        <h2 class="big">Tres líneas, una misma exigencia</h2>
+        <p class="serif">Cada proyecto es distinto. Por eso trabajamos tres sistemas que se adaptan a tu presupuesto, tu estética y el confort que buscas para tu hogar.</p>
+      </div>
+      <div class="lines">
+        <div class="line-card">
+          <div class="num">01</div>
+          <h3>Nova</h3>
+          <div class="kick">Convencional · Económica</div>
+          <p>Perfil de aluminio mínimo y máximo acristalamiento: el vidrio es el protagonista. La opción perfecta para ambientes muy iluminados sin renunciar al precio.</p>
+          <ul>
+            <li>La más económica del mercado</li>
+            <li>Mayor iluminación</li>
+            <li>Vidrio simple, templado o laminado</li>
+          </ul>
+        </div>
+        <div class="line-card">
+          <div class="num">02</div>
+          <h3>Euro</h3>
+          <div class="kick">Hermética · Premium</div>
+          <p>Marcos anchos de aluminio, diseño moderno y finos acabados. Cierre hermético que no deja pasar polvo ni viento, ideal para mamparas de piso a techo.</p>
+          <ul>
+            <li>Cierre hermético y robusto</li>
+            <li>Grandes dimensiones</li>
+            <li>Series 25 · 35 · 60 · 71 · 80</li>
+          </ul>
+        </div>
+        <div class="line-card">
+          <div class="num">03</div>
+          <h3>PVC</h3>
+          <div class="kick">Termoacústica</div>
+          <p>Perfiles de PVC con aislamiento térmico y acústico. Bloquea el ruido de la calle y mantiene la temperatura interior — hogares más confortables y eficientes.</p>
+          <ul>
+            <li>Antiruido y eficiencia energética</li>
+            <li>Corrediza · Batiente · Oscilobatiente</li>
+            <li>Vidrio insulado (DVH)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CÓMO FUNCIONA -->
+  <section id="cotizador" class="how">
+    <div class="wrap">
+      <div class="lead-block">
+        <span class="eyebrow">Cotizador con IA</span>
+        <h2 class="big">Tu cotización en PDF, en segundos</h2>
+        <p class="serif" style="color:#c9c6bf">Nuestro asistente conversa contigo, entiende tu proyecto y arma una cotización profesional lista para descargar. Lo que antes tomaba horas, ahora toma una charla.</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="n">1</div>
+          <h4>Cuéntale tu proyecto</h4>
+          <p>Ambiente, medidas, línea, tipo de vidrio y color. El asistente te guía paso a paso y hasta te recomienda la línea ideal.</p>
+        </div>
+        <div class="step">
+          <div class="n">2</div>
+          <h4>Calcula al instante</h4>
+          <p>Con precios referenciales por m² arma el detalle, aplica el IGV y calcula el total de cada partida automáticamente.</p>
+        </div>
+        <div class="step">
+          <div class="n">3</div>
+          <h4>Descarga tu PDF</h4>
+          <p>Recibes una cotización branded, lista para revisar y compartir. Luego coordinamos la visita técnica de medición.</p>
+        </div>
+      </div>
+      <div class="cta-center">
+        <p>Pruébalo ahora mismo 👇</p>
+        <a class="btn-gold lg" href="#" onclick="if(window.vidrialiaAgent){window.vidrialiaAgent.open();}return false;">Generar mi cotización</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="contact">
+    <div class="wrap">
+      <div class="lead-block">
+        <span class="eyebrow">Contáctanos</span>
+        <h2 class="big">Visítanos o escríbenos</h2>
+      </div>
+      <div class="contact-grid">
+        <div>
+          <div class="item">
+            <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z"/></svg></div>
+            <div><b>Showroom Lince</b><span>César Canevaro 1238, Lince — Lima</span></div>
+          </div>
+          <div class="item">
+            <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z"/></svg></div>
+            <div><b>Showroom Miraflores</b><span>Calle 2 de Mayo 516, Miraflores — Lima</span></div>
+          </div>
+          <div class="item">
+            <div class="ic"><svg viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg></div>
+            <div><b>Correo</b><span>ventas@vidrialia.com</span></div>
+          </div>
+          <div class="item">
+            <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.9 6h-2.6a15.7 15.7 0 0 0-1.2-3.1A8 8 0 0 1 18.9 8zM12 4c.8 1.1 1.4 2.4 1.8 4h-3.6C10.6 6.4 11.2 5.1 12 4zM4.3 14a7.9 7.9 0 0 1 0-4h3a17.5 17.5 0 0 0 0 4H4.3zm.8 2h2.6c.3 1.1.7 2.2 1.2 3.1A8 8 0 0 1 5.1 16zm2.6-8H5.1a8 8 0 0 1 3.8-3.1C8.4 5.8 8 6.9 7.7 8zM12 20c-.8-1.1-1.4-2.4-1.8-4h3.6c-.4 1.6-1 2.9-1.8 4zm2.2-6H9.8a15.3 15.3 0 0 1 0-4h4.4a15.3 15.3 0 0 1 0 4zm.9 5.1c.5-.9.9-2 1.2-3.1h2.6a8 8 0 0 1-3.8 3.1zM16.7 14a17.5 17.5 0 0 0 0-4h3a7.9 7.9 0 0 1 0 4h-3z"/></svg></div>
+            <div><b>Web</b><span>www.vidrialia.com</span></div>
+          </div>
+        </div>
+        <div class="card-quote">
+          <span class="eyebrow" style="color:var(--gold)">Empieza aquí</span>
+          <h3>Cotiza tu proyecto</h3>
+          <p>Abre el asistente, cuéntale qué necesitas y descarga tu cotización en PDF en cuestión de minutos.</p>
+          <a class="btn-gold" href="#" onclick="if(window.vidrialiaAgent){window.vidrialiaAgent.open();}return false;">Abrir el cotizador</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <img src="/logo.jpg" alt="Vidrialia">
+      <span>© Vidrialia · Ventanas y Mamparas · Lima, Perú &nbsp;·&nbsp; <a href="/politica-privacidad">Política de privacidad</a></span>
+      <span>Demo · <a href="https://ijvagency.com/" target="_blank" rel="noopener">Powered by IJV</a></span>
+    </div>
+  </footer>
+
+  <!-- Generador de PDF (vendorizado) + widget -->
+  <script src="/widget/vendor/jspdf.umd.min.js" defer></script>
+  <script src="/widget/agent.js" defer></script>
+</body>
+</html>
